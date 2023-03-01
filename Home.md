@@ -1,6 +1,6 @@
 Welcome! In this wiki I will be noting down useful info (to me) in particular for the [report components feature on warcraftlogs](https://articles.warcraftlogs.com/help/what-are-report-components) but also notes about log viewing and manipulation in general.
 
-## Resources
+# Resources
 
 * [RPGLogs Scripting API Reference Docs](https://www.warcraftlogs.com/scripting-api-docs/warcraft/modules/RpgLogs.html)
 * Official Articles:
@@ -19,7 +19,7 @@ Welcome! In this wiki I will be noting down useful info (to me) in particular fo
   * [Demos](https://www.highcharts.com/demo)
   * [API Reference](https://api.highcharts.com/highcharts/)
 
-## Common problems
+# Common problems
 
 **Problem**: My report components are all displaying a vague error AND/OR the dev console is displaying a bunch of 404 errors.
 
