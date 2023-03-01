@@ -1,5 +1,24 @@
 Welcome! In this wiki I will be noting down useful info (to me) in particular for the [report components feature on warcraftlogs](https://articles.warcraftlogs.com/help/what-are-report-components) but also notes about log viewing and manipulation in general.
 
+## Resources
+
+* [RPGLogs Scripting API Reference Docs](https://www.warcraftlogs.com/scripting-api-docs/warcraft/modules/RpgLogs.html)
+* Official Articles:
+  * [What Are Report Components?](https://articles.warcraftlogs.com/help/what-are-report-components)
+  * [Report Components: The Dashboard](https://articles.warcraftlogs.com/help/report-components-the-dashboard)
+  * [Report Components: The Sandbox](https://articles.warcraftlogs.com/help/report-components-the-sandbox)
+  * [Report Components: Sharing Dashboards & Components](https://articles.warcraftlogs.com/help/report-components-sharing-dashboards-and-components)
+  * [Report Components: Json Tree](https://articles.warcraftlogs.com/help/report-components-json-tree)
+  * [Report Components: Enhanced Markdown](https://articles.warcraftlogs.com/help/report-components-enhanced-markdown)
+  * [Report Components: Table](https://articles.warcraftlogs.com/help/report-components-table)
+  * [Report Components: Chart](https://articles.warcraftlogs.com/help/report-components-chart)
+  * [Report Components: Best Practices](https://articles.warcraftlogs.com/help/report-components-best-practices)
+* [High Charts](https://www.highcharts.com/):
+  * High charts is the graphing library used by WCL components. There is a lot of information on the web about using highcharts and a google search will often point you in the direction you need. 
+  * [Docs](https://www.highcharts.com/docs/index)
+  * [Demos](https://www.highcharts.com/demo)
+  * [API Reference](https://api.highcharts.com/highcharts/)
+
 ## Common problems
 
 **Problem**: My report components are all displaying a vague error AND/OR the dev console is displaying a bunch of 404 errors.
