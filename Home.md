@@ -6,7 +6,7 @@ Welcome! In this wiki I will be noting down useful info (to me) in particular fo
 
 ![A Report Components dashboard where every component is an error that reads: "An error has occurred. This is likely temporary. Try again later."](https://i.imgur.com/ObOzt6N.png)
 
-**Solution**: Check your address bar and make sure you **don't** have a `/` between the report code and the `#` hash parameters.
+**Solution**: Check your address bar and make sure you **don't** have a `/` between the report code and the `#` hash parameters. The WCL team is aware of this issue and will fix it eventually but for now this is an easy workaround.
 
 ![A demonstration of removing the slash between the report code and the hash parameters](https://i.imgur.com/qcLSN3A.png)
 
