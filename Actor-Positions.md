@@ -39,7 +39,7 @@ The game reports the actor's facing as a value in radians, where north is 0 and 
 
 Warcraft Logs reports this value as a negative integer, representing the facing in radians, multiplied by 100, where north is **-5π/2** and values increase **clockwise** to -π/2. These values are rounded up, so the total range is -7.86 to -1.58.
 
-If you want a second x, y pair to represent a line from the actor's location along it's facing, you can use the following: 
+For graphing purposes, if you want a second x, y pair to represent a line from the actor's location along it's facing, you can use the following: 
 ```js
 // Let D be some distance 
 const x1 = x + D * Math.cos(facing / 100);
