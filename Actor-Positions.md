@@ -13,7 +13,7 @@ Many types of combat events include the position of one of the actors (typically
 There are three different positional properties:
 * **x**: The x-coordinate of the actor's location, multiplied by 100.
 * **y**: The y-coordinate of the actor's location, multiplied by 100.
-* **facing**: The direction the actor is looking at the time of the event. See below for info.
+* **facing**: The direction the actor is looking. See below for info.
 
 # Facing
 
