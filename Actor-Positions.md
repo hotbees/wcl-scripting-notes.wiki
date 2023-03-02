@@ -17,7 +17,7 @@ There are three different positional properties:
 
 # Facing
 
-The game reports this value as a value in radians representing the facing of the character, where north is 0 and values increase counter-clockwise to 2π (6.28). This is different from the typical representation where 0 would represent "east".
+The game reports the actor's facing as a value in radians, where north is 0 and values increase counter-clockwise to 2π (6.28). This is different from the typical representation where 0 would represent "east".
 
 Warcraft Logs reports this value as a negative integer, representing the facing in radians, multiplied by 100, where north is **-5π/2** and values increase **clockwise** to -π/2. These values are rounded up, so the total range is -7.86 to -1.58.
 
