@@ -46,7 +46,7 @@ const x1 = x + D * Math.cos(facing / 100);
 const y1 = y - D * Math.sin(facing / 100);
 ```
 
-And if you want to transform the facing into the typical representation (0 is east, increasing counter-clockwise) you can use this: 
+And if you want to transform the facing into an angle in the typical representation (0 is east, increasing counter-clockwise to 2π) you can use this: 
 ```js
 const newFacing = Math.atan2(-Math.sin(facing / 100), Math.cos(facing / 100));
 ```
