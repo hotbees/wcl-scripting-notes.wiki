@@ -1,4 +1,4 @@
-Several types of combat events include the position of one of the actors. The table below uses the values found in the `Event.type` field. This information may be incomplete!
+Several types of combat events include the position of one of the actors. The table below uses the event types found in the `Event.type` field. This information may be incomplete!
 
 | type           | Actor with position | notes |
 |----------------|---------------------|-------|
