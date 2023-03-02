@@ -15,9 +15,7 @@ We have three different positional properties:
 * **y**: The y-coordinate of the actor's location, multiplied by 100.
 * **facing**: The direction the actor is looking at the time of the event. See below for info.
 
-## Facing
-
-The facing value isn't as straight forward as the rest of the values. My mathematical ability here isn't very strong so bear with me:
+# Facing
 
 The game reports this value as a value in radians representing the facing of the character, where north is 0 and values increase counter-clockwise to 2π (6.28). This is different from the typical representation where 0 would represent "east".
 
