@@ -19,9 +19,9 @@ We have three different positional properties:
 
 The facing value isn't as straight forward as the rest of the values. My mathematical ability here isn't very strong so bear with me:
 
-The game reports this value as a value in radians representing the facing of the character, where north is 0 and values increase counter-clockwise to 2π (~6.28). This is different from the typical representation where 0 would represent "east".
+The game reports this value as a value in radians representing the facing of the character, where north is 0 and values increase counter-clockwise to 2π (6.28). This is different from the typical representation where 0 would represent "east".
 
-Warcraft Logs reports this value as a negative integer, representing the facing in radians, multiplied by 100, where north is **-5π/2** (~-7.85) and values increase **clockwise** to -π/2 (~-1.57).
+Warcraft Logs reports this value as a negative integer, representing the facing in radians, multiplied by 100, where north is **-5π/2** (-7.85) and values increase **clockwise** to -π/2 (-1.57).
 
 If you want a second x, y pair to represent a line from the actor's location along it's facing, you can use the following: 
 ```js
