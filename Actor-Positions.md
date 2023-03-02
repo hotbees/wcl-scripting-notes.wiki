@@ -2,10 +2,10 @@ Several types of combat events include the position of one of the actors. The ta
 
 | type           | Actor with position | notes |
 |----------------|---------------------|-------|
-| damage         | target              | Only successful attacks have a position. A `hitType` of "miss", "parry", "immune", or "absorbedHit" does not. |
-| heal           | target              | Absorbed healing (type `absorbed`) does not have a position. |
-| cast           | source              | Only successful casts (type `cast`) have a position, events with type `begincast` do not. MOST casts have a source position, but there are some which do not. Some casts have a target position alone, for example Anti-Magic Zone applying its absorb to players. Some casts simply have no position associated with them. This is rare. |
-| resourcechange | target              | Most `resourcechange` events are self-targeted and thus have a source position as well. There are a few abilities which give unto others (Blessing of Winter, Source of Magic, Mana Spring) and also Mindbender resource gain (Power Leech) transfers resource from the pet to the priest. |
+| damage         | target              | Only successful attacks have a position. A `hitType` of `"miss"`, `"parry"`, `"immune"`, or `"absorbedHit"` does not. |
+| heal           | target              | Absorbed healing (type `"absorbed"`) does not have a position. |
+| cast           | source              | Only successful casts (type `"cast"`) have a position, events with type "begincast" do not. MOST casts have a source position, but there are some which do not. Some casts have a target position alone, for example Anti-Magic Zone applying its absorb to players. Some casts simply have no position associated with them. This is rare. |
+| resourcechange | target              | Most "resourcechange" events are self-targeted and thus have a source position as well. There are a few abilities which give unto others (Blessing of Winter, Source of Magic, Mana Spring) and also Mindbender resource gain (Power Leech) transfers resource from the pet to the priest. |
 | drain          | target              | These events are rare, the only drain events I'm aware of are feral druid's Ferocious Bite, and it targets the druid so the source and target are identical. |
 
 Actor positions listed are the actor which most consistently has a position. Some events as noted will also give a position to the other actor, but this is unreliable. 
@@ -16,7 +16,7 @@ Events not listed don't have a position associated with them.
 
 The location information for the source or target is stored within the `sourceResources` or `targetResources` property respectively.
 
-Here is an example structure of the resources objects on a `damage` event:
+Here is an example structure of the resources objects on a `"damage"` event:
 
 ```js
 "targetResources": {
@@ -58,4 +58,4 @@ const newFacing = Math.atan2(y1 - y, x1 - x);
 # Miscellany
 
 * A [GeoGebra file](https://www.geogebra.org/calculator/uyrqw4rm) showing the relationship between the different angles described in the facing section.
-* Light of the Martyr triggers a `damage` event on the paladin despite being categorized under `healing`. If this event is immuned (has a `hitType` of `immune` or `absorbedHit`) it will not have a position associated with it.
+* Light of the Martyr triggers a `"damage"` event on the paladin despite being categorized under `"healing"`. If this event is immuned (has a `hitType` of `"immune"` or `"absorbedHit"`) it will not have a position associated with it.
