@@ -4,8 +4,8 @@ Several types of combat events include the position of one of the actors. The ta
 |----------------|---------------------|-------|
 | damage         | target              | Only successful attacks have a position. A `hitType` of `"miss"`, `"parry"`, `"immune"`, or `"absorbedHit"` does not. |
 | heal           | target              | Absorbed healing (type `"absorbed"`) does not have a position. |
-| cast           | source              | Only successful casts (type `"cast"`) have a position, events with type "begincast" do not. MOST casts have a source position, but there are some which do not. Some casts have a target position alone, for example Anti-Magic Zone applying its absorb to players. Some casts simply have no position associated with them. This is rare. |
-| resourcechange | target              | Most "resourcechange" events are self-targeted and have a source position as well. There are a few abilities which target another actor (Blessing of Winter, Source of Magic, Mana Spring) and also Mindbender resource gain (Power Leech) transfers resource from the pet to the priest. |
+| cast           | source              | Only successful casts (type `"cast"`) have a position, events with type `"begincast"` do not. MOST casts have a source position, but there are some which do not. Some casts have a target position alone, for example Anti-Magic Zone applying its absorb to players. Some casts simply have no position associated with them. This is rare. |
+| resourcechange | target              | Most `"resourcechange"` events are self-targeted and have a source position as well. There are a few abilities which target another actor (Blessing of Winter, Source of Magic, Mana Spring) and also Mindbender resource gain (Power Leech) transfers resource from the pet to the priest. |
 | drain          | target              | These events are rare, the only drain events I'm aware of are feral druid's Ferocious Bite, and it targets the druid so the source and target are identical. |
 
 Actor positions listed are the actor which most consistently has a position. Some events as noted will also give a position to the other actor, but this is unreliable. 
