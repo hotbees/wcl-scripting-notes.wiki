@@ -41,7 +41,7 @@ Warcraft Logs reports this value as a negative integer, representing the facing 
 
 For graphing purposes, if you want a second x, y pair to represent a line from the actor's location along it's facing, you can use the following: 
 ```js
-// Let D be some distance 
+// Let D be some distance (the length of the line)
 const x1 = x + D * Math.cos(facing / 100);
 const y1 = y - D * Math.sin(facing / 100);
 ```
