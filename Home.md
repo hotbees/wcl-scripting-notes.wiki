@@ -1,4 +1,4 @@
-⚠️ **This is NOT official documentation, it is my own personal notes. Please do not contact WarcraftLogs staff about inaccuracies, instead open an issue or DM me on Discord @bees** ⚠️
+⚠️ **This is NOT official documentation, it is my own personal notes. If you notice any inaccuracies, feel free to open an issue or DM me on Discord @bees** ⚠️
 
 Welcome! In this wiki I will be noting down useful info (to me) in particular for the [report components feature on warcraftlogs](https://articles.warcraftlogs.com/help/what-are-report-components) but most information should also apply to the Script Pins feature or log viewing and manipulation in general.
 
